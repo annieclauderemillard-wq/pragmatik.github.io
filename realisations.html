@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio | Stratégie Pragmatik</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Portfolio de Stratégie Pragmatik : réseaux sociaux, rédaction, image de marque, sites web et efficience pour les PME de la Rive-Sud.">
+<meta property="og:title" content="Portfolio | Stratégie Pragmatik">
+<meta property="og:description" content="Réseaux sociaux, rédaction, image de marque et sites web pour les PME de la Rive-Sud.">
+<meta property="og:image" content="https://pragmatik.ca/pf-ban-dec.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--foret:#264D1F;--foret-2:#1C3A17;--terra:#C66A4E;--sauge:#84A593;--sable:#C9A867;--creme:#F5EFE3;--encre:#1F2A1C;--gris:#5E6A5A;--ligne:#E3D9C6;--blanc:#FFFDF8}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{font-family:'Quicksand',system-ui,sans-serif;background:var(--creme);color:var(--encre);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:500;line-height:1.1;letter-spacing:-.01em}
+h1 em,h2 em{font-style:italic;color:var(--terra)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--terra);color:#fff;font-weight:700;text-decoration:none;padding:12px 22px;border-radius:999px;font-size:.95rem;transition:background .2s}
+.btn:hover{background:#B35C42}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* En-tête */
+header{background:var(--foret);color:var(--creme)}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand span{font-weight:700;letter-spacing:.22em;font-size:1rem}
+.intro{padding:34px 0 30px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:end}
+.intro h1{font-size:clamp(2.4rem,5.4vw,4rem)}
+.intro h1 em{color:var(--sable)}
+.intro p{color:rgba(245,239,227,.86)}
+.nav{display:flex;gap:8px;flex-wrap:wrap;padding-bottom:22px}
+.nav a{color:var(--creme);text-decoration:none;font-weight:600;font-size:.9rem;padding:8px 15px;border-radius:999px;border:1px solid rgba(245,239,227,.3)}
+.nav a:hover{background:rgba(245,239,227,.12)}
+
+/* Sections */
+.sec{padding:64px 0 8px}
+.head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:2px solid var(--encre);padding-bottom:12px;margin-bottom:28px}
+.head h2{font-size:clamp(1.8rem,3.6vw,2.6rem)}
+.head span{color:var(--gris);font-weight:600;font-size:.95rem}
+.sub{font-family:'Fraunces',serif;font-size:1.3rem;margin:34px 0 14px}
+.sub small{font-family:'Quicksand',sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--terra);margin-left:8px}
+
+/* Milieux d'affaires */
+.biz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.bz{background:var(--blanc);border:1px solid var(--ligne);border-radius:16px;padding:24px}
+.bz h3{font-size:1.25rem;margin-bottom:8px}
+.bz p{color:var(--gris);font-size:.95rem}
+.sectors{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.sectors span{font-size:.86rem;font-weight:600;background:var(--foret);color:var(--creme);padding:7px 14px;border-radius:999px}
+
+/* Publications et reels */
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.posts img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;box-shadow:0 14px 30px -20px rgba(31,42,28,.6)}
+.reels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.reel{position:relative;border-radius:14px;overflow:hidden;box-shadow:0 14px 30px -20px rgba(31,42,28,.6)}
+.reel img{width:100%;aspect-ratio:9/16;object-fit:cover}
+.reel::after{content:"";position:absolute;right:12px;bottom:12px;width:38px;height:38px;border-radius:50%;background:rgba(255,253,248,.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l9 5-9 5z' fill='%23C66A4E'/%3E%3C/svg%3E") center/20px no-repeat}
+.reel b{position:absolute;left:12px;bottom:18px;font-size:.7rem;letter-spacing:.12em;background:var(--terra);color:#fff;padding:3px 9px;border-radius:999px}
+.who{font-size:.85rem;color:var(--gris);font-weight:600;margin-top:8px}
+
+/* Rédaction */
+.copy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}
+.cp{background:var(--blanc);border:1px solid var(--ligne);border-radius:16px;overflow:hidden}
+.cp-top{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--ligne)}
+.cp-top i{width:30px;height:30px;border-radius:50%;flex:none}
+.cp-top b{font-size:.9rem}
+.cp-top small{display:block;color:var(--gris);font-size:.75rem}
+.cp img{width:100%;aspect-ratio:1;object-fit:cover}
+.cp p{padding:16px 16px 6px;font-size:.92rem;white-space:pre-line}
+.cp .tags{padding:0 16px 16px;font-size:.84rem;color:#3B6FA8}
+.why{margin-top:22px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.why div{border-left:3px solid var(--sable);padding:4px 0 4px 12px;font-size:.92rem;color:var(--gris)}
+.why b{display:block;color:var(--encre)}
+
+/* Image de marque */
+.brandgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.brandgrid .wide{grid-column:1/-1}
+.brandgrid img{width:100%;border-radius:12px;box-shadow:0 14px 30px -20px rgba(31,42,28,.6)}
+.logo-box{border-radius:12px;display:flex;align-items:center;justify-content:center;min-height:200px;padding:28px}
+.logo-box img{box-shadow:none;max-height:150px;width:auto}
+
+/* Sites */
+.sites{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 32px}
+.site a.shot{position:relative;display:block;padding-right:16%;text-decoration:none}
+.frame{border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 20px 44px -26px rgba(31,42,28,.6),0 0 0 1px var(--ligne)}
+.bar{display:flex;align-items:center;gap:5px;height:24px;padding:0 10px;background:#EDE6D8}
+.bar i{width:8px;height:8px;border-radius:50%;background:#D3C9B5}
+.bar u{text-decoration:none;margin-left:8px;font-size:.68rem;font-weight:600;color:var(--gris);background:var(--blanc);border-radius:5px;padding:1px 8px}
+.frame img{width:100%;aspect-ratio:16/9.6;object-fit:cover;object-position:top}
+.phone{position:absolute;right:0;bottom:-14px;width:24%;border-radius:16px;border:5px solid #1F2A1C;overflow:hidden;box-shadow:0 16px 30px -14px rgba(0,0,0,.55);background:#000}
+.phone img{width:100%;aspect-ratio:9/17;object-fit:cover;object-position:top}
+.site .meta{padding-top:24px}
+.site .tag{font-size:.74rem;text-transform:uppercase;letter-spacing:.12em;font-weight:700;color:var(--terra)}
+.site h3{font-size:1.4rem;margin:4px 0 6px}
+.site p{color:var(--gris);font-size:.95rem}
+.site .link{display:inline-block;margin-top:8px;font-weight:700;color:var(--foret);text-decoration:none}
+.site .link:hover{color:var(--terra)}
+
+/* Efficience */
+.eff{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ef{background:var(--blanc);border:1px solid var(--ligne);border-radius:14px;padding:20px}
+.ef h3{font-size:1.1rem;margin-bottom:6px}
+.ef p{color:var(--gris);font-size:.92rem}
+
+/* Fin */
+.cta{background:var(--foret-2);color:var(--creme);text-align:center;padding:72px 0;margin-top:72px}
+.cta h2{font-size:clamp(1.9rem,4vw,2.7rem);max-width:700px;margin:0 auto}
+.cta h2 em{color:var(--sable)}
+.cta p{margin:14px auto 26px;max-width:520px;color:rgba(245,239,227,.82)}
+.contact{margin-top:22px;display:flex;justify-content:center;gap:22px;flex-wrap:wrap;font-weight:600}
+.contact a{text-decoration:none;border-bottom:1px solid rgba(245,239,227,.35)}
+footer{background:var(--foret-2);color:rgba(245,239,227,.6);text-align:center;font-size:.85rem;padding:0 0 28px}
+footer a{color:rgba(245,239,227,.85);text-decoration:none}
+
+@media (max-width:900px){
+  .intro{grid-template-columns:1fr;gap:14px}
+  .biz,.copy,.eff{grid-template-columns:1fr}
+  .reels{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .why{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sites{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .top .btn{display:none}
+  .posts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .brandgrid{grid-template-columns:1fr}
+  .sec{padding:48px 0 4px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="https://pragmatik.ca">
+        <svg width="30" height="30" viewBox="0 0 56 56" shape-rendering="crispEdges" aria-hidden="true">
+          <rect x="0" y="0" width="14" height="14" fill="#F0E9D6"/><rect x="14" y="0" width="14" height="14" fill="#DDD6C2"/>
+          <rect x="0" y="14" width="14" height="14" fill="#DDD6C2"/><rect x="14" y="14" width="14" height="14" fill="#CBC4B0"/>
+          <rect x="28" y="0" width="14" height="14" fill="#C4694A"/><rect x="42" y="0" width="14" height="14" fill="#B05E42"/>
+          <rect x="28" y="14" width="14" height="14" fill="#B05E42"/><rect x="42" y="14" width="14" height="14" fill="#9C5339"/>
+          <rect x="0" y="28" width="14" height="14" fill="#C4A882"/><rect x="14" y="28" width="14" height="14" fill="#B89670"/>
+          <rect x="0" y="42" width="14" height="14" fill="#B89670"/><rect x="14" y="42" width="14" height="14" fill="#A6845E"/>
+          <rect x="28" y="28" width="14" height="14" fill="#8A9E8A"/><rect x="42" y="28" width="14" height="14" fill="#7A8E7A"/>
+          <rect x="28" y="42" width="14" height="14" fill="#7A8E7A"/><rect x="42" y="42" width="14" height="14" fill="#6A7E6A"/>
+        </svg>
+        <span>PRAGMATIK</span>
+      </a>
+      <a class="btn" href="https://calendly.com/annie-claude-remillard-hec" target="_blank" rel="noopener">Appel gratuit de 15 min</a>
+    </div>
+    <div class="intro">
+      <h1>Pragmatique dans l'approche. <em>Ambitieuse dans les résultats.</em></h1>
+      <p>J'écoute, je structure, je livre. Pas de jargon, pas de flafla : des actions concrètes et des outils qui fonctionnent pour les PME de Saint-Jean-sur-Richelieu, de Saint-Hubert et de la Rive-Sud.<br><br><b>Annie-Claude Rémillard</b>, Stratégie Pragmatik</p>
+    </div>
+    <nav class="nav" aria-label="Sections">
+      <a href="#affaires">Votre réalité d'affaires</a>
+      <a href="#reseaux">Publications et reels</a>
+      <a href="#redaction">Rédaction</a>
+      <a href="#marque">Image de marque</a>
+      <a href="#sites">Sites web</a>
+      <a href="#efficience">Efficience</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="sec" id="affaires">
+    <div class="head"><h2>Je comprends votre <em>réalité d'affaires</em></h2><span>Avant de créer, je comprends comment vous vendez</span></div>
+    <div class="biz">
+      <div class="bz"><h3>Je parle le langage des entrepreneurs</h3><p>Soumissions, licence RBQ, garantie GCR, membre de la CMEQ, saisons creuses et pleines : je sais ce qui rassure vos clients et je le mets de l'avant, sans jargon.</p></div>
+      <div class="bz"><h3>Chaque publication a un objectif</h3><p>Faire appeler, faire demander une soumission, préparer la prochaine saison, faire connaître le propriétaire. Le contenu suit votre cycle de vente, pas l'inverse.</p></div>
+      <div class="bz"><h3>Une formation en stratégie</h3><p>CRHA, je termine un DESS en analyse d'affaires TI à HEC Montréal, avec une expérience en stratégie et en développement organisationnel dans une grande organisation.</p></div>
+    </div>
+    <div class="sectors">
+      <span>Construction et maisons neuves</span><span>Électricité</span><span>Entretien extérieur</span><span>Déneigement</span><span>Planchers</span><span>Patios et clôtures</span><span>Services financiers</span><span>Coiffure</span><span>Musique</span>
+    </div>
+  </section>
+
+  <section class="sec" id="reseaux">
+    <div class="head"><h2>Publications et <em>reels</em></h2><span>Facebook · Instagram · TikTok</span></div>
+    <h3 class="sub">Publications <small>Format carré</small></h3>
+    <div class="posts">
+      <img src="pf-post-jarry.jpg" alt="Publication Jarry Construction : Découvrez nos services" loading="lazy">
+      <img src="pf-post-fdt.jpg" alt="Publication FDT Construction : Découvrez nos modèles" loading="lazy">
+      <img src="pf-post-lavage.jpg" alt="Publication Lavage Union : Découvrez nos services" loading="lazy">
+      <img src="pf-post-dec.jpg" alt="Publication DEC Électrique : Un disjoncteur qui saute, c'est un signal" loading="lazy">
+      <img src="pf-post-jarry2.jpg" alt="Publication Jarry Construction : Le saviez-vous ?" loading="lazy">
+      <img src="pf-post-lavage2.jpg" alt="Publication Lavage Union : La qualité de l'air est essentielle" loading="lazy">
+    </div>
+    <h3 class="sub">Reels <small>Vidéo verticale</small></h3>
+    <div class="reels">
+      <div><div class="reel"><img src="pf-reel-fdt.jpg" alt="Reel FDT Construction : Tout commence avec un rêve" loading="lazy"><b>REEL</b></div><p class="who">FDT Construction · nouvelle image</p></div>
+      <div><div class="reel"><img src="pf-reel-dec.jpg" alt="Reel DEC Électrique : témoignage de Karl, maître électricien" loading="lazy"><b>REEL</b></div><p class="who">DEC Électrique · le propriétaire</p></div>
+      <div><div class="reel"><img src="pf-reel-deneigement.jpg" alt="Reel Déneigement Jarry : On est prêts" loading="lazy"><b>REEL</b></div><p class="who">Déneigement Jarry · début de saison</p></div>
+      <div><div class="reel"><img src="pf-reel-lavage.jpg" alt="Reel Lavage Union : Le temps laisse des traces" loading="lazy"><b>REEL</b></div><p class="who">Lavage Union · avant / après</p></div>
+    </div>
+  </section>
+
+  <section class="sec" id="redaction">
+    <div class="head"><h2>La <em>rédaction</em></h2><span>Des textes publiés, tels quels</span></div>
+    <div class="copy">
+      <article class="cp">
+        <div class="cp-top"><i style="background:#0E8C8C"></i><div><b>DEC Électrique</b><small>Conseil · sécurité</small></div></div>
+        <img src="pf-post-dec.jpg" alt="Visuel de la publication de DEC Électrique" loading="lazy">
+        <p>Un disjoncteur qui saute, c'est un signal. ⚠️
+
+Il coupe le courant pour protéger vos fils contre la surchauffe. Les causes les plus fréquentes :
+1️⃣ Une surcharge : trop d'appareils sur le même circuit
+2️⃣ Un appareil défectueux
+3️⃣ Un court-circuit
+
+Ça se répète? Laissez le circuit hors tension et faites vérifier votre installation par un maître électricien.
+
+📞 514 742-6563 · Lien dans la bio
+RBQ 5852-0255-01</p>
+        <div class="tags">#SécuritéÉlectrique #MaîtreÉlectricien #ÉlectricienRiveSud #SaintJeanSurRichelieu</div>
+      </article>
+      <article class="cp">
+        <div class="cp-top"><i style="background:#E9851F"></i><div><b>FDT Construction</b><small>Processus · confiance</small></div></div>
+        <p>🔨 Vous rêvez d'emménager dans une maison neuve au printemps ? C'est cet hiver que tout se planifie.
+
+Chez FDT Construction, votre projet suit un parcours clair en 5 étapes, avec un seul interlocuteur du début à la fin :
+🔸 Rencontre : vos besoins, votre terrain et votre budget
+🔸 Plans &amp; prix : plus de 100 modèles personnalisables et une soumission détaillée
+🔸 Permis : on prépare et dépose les demandes auprès de la ville
+🔸 Charpente &amp; chantier : structure de bois montée par nos équipes, puis finitions
+🔸 Remise des clés : inspection finale ensemble, puis bienvenue chez vous !
+
+🪵 Spécialistes en charpente de bois · Maisons neuves clé en main
+RBQ 5768-1496-01 · Protégé par la Garantie de construction résidentielle (GCR)</p>
+        <div class="tags">#FDTConstruction #MaisonNeuve #CharpenteDeBois #HautRichelieu #Montérégie</div>
+      </article>
+      <article class="cp">
+        <div class="cp-top"><i style="background:#1E7FD0"></i><div><b>Lavage Union</b><small>Saison · appel à l'action</small></div></div>
+        <p>💧 Votre fournaise va travailler fort tout l'hiver. Est-elle prête ?
+
+Nettoyage en profondeur : on ouvre les conduits principaux pour déloger la poussière là où elle se cache. Votre maison reste protégée du début à la fin, et on vous montre tout, sans surprise.
+
+Le résultat : un système propre et un air plus sain tout l'hiver.
+
+Réservez avant le grand froid. Soumission gratuite en 24 heures !
+🌐 lavageunion.com
+📞 438 521-2103
+📍 Montréal · Rive-Sud · Montérégie</p>
+        <div class="tags">#LavageUnion #NettoyageDeFournaise #RiveSud</div>
+      </article>
+    </div>
+    <div class="why">
+      <div><b>Une accroche qui arrête</b>La première ligne parle d'un problème ou d'un désir du client.</div>
+      <div><b>Un message utile</b>Un conseil, un processus ou un résultat, jamais du remplissage.</div>
+      <div><b>La crédibilité visible</b>RBQ, GCR, CMEQ, garanties : ce qui rassure est écrit.</div>
+      <div><b>Une action claire</b>Appeler, demander une soumission, visiter le site.</div>
+    </div>
+  </section>
+
+  <section class="sec" id="marque">
+    <div class="head"><h2>Image de marque <em>&amp;</em> bannières</h2><span>Logos, bannières de page, visuels</span></div>
+    <div class="brandgrid">
+      <img class="wide" src="pf-ban-dec.jpg" alt="Bannière DEC Électrique : Précision. Fiabilité." loading="lazy">
+      <img src="pf-ban-g2.jpg" alt="Bannière G2 Stratèges : Un bon parcours, ça se planifie" loading="lazy">
+      <img src="pf-ban-jarry.jpg" alt="Bannière Jarry Construction générale" loading="lazy">
+      <div class="logo-box" style="background:var(--foret)"><img src="pf-logo-fdt.png" alt="Logo FDT Construction" style="mix-blend-mode:screen" loading="lazy"></div>
+      <div class="logo-box" style="background:#fff;border:1px solid var(--ligne)"><img src="pf-logo-auto.png" alt="Logo Auto Option" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="sites">
+    <div class="head"><h2>Sites <em>web</em></h2><span>Ordinateur · mobile · cliquez pour visiter</span></div>
+    <div class="sites">
+      <article class="site"><a class="shot" href="https://fdtconstruction.com" target="_blank" rel="noopener"><div class="frame"><div class="bar"><i></i><i></i><i></i><u>fdtconstruction.com</u></div><img src="pf-site-fdt.jpg" alt="Site de FDT Construction sur ordinateur" loading="lazy"></div><div class="phone"><img src="pf-mob-fdt.jpg" alt="Site de FDT Construction sur mobile" loading="lazy"></div></a>
+        <div class="meta"><span class="tag">Entrepreneur général · Saint-Jean-sur-Richelieu</span><h3>FDT Construction</h3><p>Nouvelle image de marque et site centré sur la charpente de bois et les modèles personnalisables.</p><a class="link" href="https://fdtconstruction.com" target="_blank" rel="noopener">fdtconstruction.com →</a></div></article>
+
+      <article class="site"><a class="shot" href="https://lavageunion.com" target="_blank" rel="noopener"><div class="frame"><div class="bar"><i></i><i></i><i></i><u>lavageunion.com</u></div><img src="pf-site-lavage.jpg" alt="Site de Lavage Union sur ordinateur" loading="lazy"></div><div class="phone"><img src="pf-mob-lavage.jpg" alt="Site de Lavage Union sur mobile" loading="lazy"></div></a>
+        <div class="meta"><span class="tag">Entretien extérieur · Montréal et Rive-Sud</span><h3>Lavage Union</h3><p>Passage de Wix à un site sur mesure, avec demande de soumission en ligne intégrée.</p><a class="link" href="https://lavageunion.com" target="_blank" rel="noopener">lavageunion.com →</a></div></article>
+
+      <article class="site"><a class="shot" href="https://decelectrique.com" target="_blank" rel="noopener"><div class="frame"><div class="bar"><i></i><i></i><i></i><u>decelectrique.com</u></div><img src="pf-site-dec.jpg" alt="Site de DEC Électrique sur ordinateur" loading="lazy"></div><div class="phone"><img src="pf-mob-dec.jpg" alt="Site de DEC Électrique sur mobile" loading="lazy"></div></a>
+        <div class="meta"><span class="tag">Électricien · Saint-Jean-sur-Richelieu</span><h3>DEC Électrique</h3><p>Site animé à effet « wow » sur mobile, fiche Google, réseaux sociaux et publicités.</p><a class="link" href="https://decelectrique.com" target="_blank" rel="noopener">decelectrique.com →</a></div></article>
+
+      <article class="site"><a class="shot" href="https://fluidecoiffure.com" target="_blank" rel="noopener"><div class="frame"><div class="bar"><i></i><i></i><i></i><u>fluidecoiffure.com</u></div><img src="pf-site-fluide.jpg" alt="Site de Fluide Coiffure sur ordinateur" loading="lazy"></div><div class="phone"><img src="pf-mob-fluide.jpg" alt="Site de Fluide Coiffure sur mobile" loading="lazy"></div></a>
+        <div class="meta"><span class="tag">Salon de coiffure · Saint-Hubert</span><h3>Fluide Coiffure</h3><p>Refonte complète : grille de prix claire, galerie de réalisations, équipe et référencement local.</p><a class="link" href="https://fluidecoiffure.com" target="_blank" rel="noopener">fluidecoiffure.com →</a></div></article>
+
+      <article class="site"><a class="shot" href="https://g2strateges.com" target="_blank" rel="noopener"><div class="frame"><div class="bar"><i></i><i></i><i></i><u>g2strateges.com</u></div><img src="pf-site-g2.jpg" alt="Site de G2 Stratèges sur ordinateur" loading="lazy"></div><div class="phone"><img src="pf-mob-g2.jpg" alt="Site de G2 Stratèges sur mobile" loading="lazy"></div></a>
+        <div class="meta"><span class="tag">Services financiers</span><h3>G2 Stratèges</h3><p>Site d'un cabinet de planification financière : services clairs, associés mis en avant, prise de contact simple.</p><a class="link" href="https://g2strateges.com" target="_blank" rel="noopener">g2strateges.com →</a></div></article>
+
+      <article class="site"><a class="shot" href="https://lavagenordik.com" target="_blank" rel="noopener"><div class="frame"><div class="bar"><i></i><i></i><i></i><u>lavagenordik.com</u></div><img src="pf-site-nordik.jpg" alt="Site de Lavage Nordik sur ordinateur" loading="lazy"></div><div class="phone"><img src="pf-mob-nordik.jpg" alt="Site de Lavage Nordik sur mobile" loading="lazy"></div></a>
+        <div class="meta"><span class="tag">Lavage à pression · Richelieu</span><h3>Lavage Nordik</h3><p>Site sobre et percutant, avec carrousel de réalisations et bouton de soumission toujours visible.</p><a class="link" href="https://lavagenordik.com" target="_blank" rel="noopener">lavagenordik.com →</a></div></article>
+
+      <article class="site"><a class="shot" href="https://patiomalo.com" target="_blank" rel="noopener" style="padding-right:0"><div class="frame"><div class="bar"><i></i><i></i><i></i><u>patiomalo.com</u></div><img src="pf-site-malo.jpg" alt="Site des Clôtures et Patios Malo" loading="lazy"></div></a>
+        <div class="meta"><span class="tag">Patios et clôtures</span><h3>Clôtures et Patios Malo</h3><p>Site vitrine haut de gamme qui met les réalisations en valeur, avec formulaire de soumission.</p><a class="link" href="https://patiomalo.com" target="_blank" rel="noopener">patiomalo.com →</a></div></article>
+
+      <article class="site"><a class="shot" href="https://annieclauderemillard-wq.github.io/farfadetbeat/" target="_blank" rel="noopener" style="padding-right:0"><div class="frame"><div class="bar"><i></i><i></i><i></i><u>farfadetbeat</u></div><img src="pf-site-farfadet.jpg" alt="Site de FarfadetBeat" loading="lazy"></div></a>
+        <div class="meta"><span class="tag">Producteur et rappeur · Montréal</span><h3>FarfadetBeat</h3><p>Premier site d'un artiste de Joy Ride Records : vitrine à son image, reel Instagram et boutique de beats.</p><a class="link" href="https://annieclauderemillard-wq.github.io/farfadetbeat/" target="_blank" rel="noopener">Visiter le site →</a></div></article>
+    </div>
+  </section>
+
+  <section class="sec" id="efficience">
+    <div class="head"><h2>Efficience <em>&amp;</em> outils</h2><span>Moins de paperasse, plus de temps pour vos clients</span></div>
+    <div class="eff">
+      <div class="ef"><h3>Soumissions qui se calculent seules</h3><p>Gabarit pour un entrepreneur général : prix, taxes et exclusions se remplissent automatiquement.</p></div>
+      <div class="ef"><h3>Soumissions et factures pro</h3><p>Gabarits à l'image de l'entreprise avec TPS et TVQ calculées, pour une entreprise de fondations.</p></div>
+      <div class="ef"><h3>CRM et facturation automatisée</h3><p>Prospects, factures récurrentes et relances au même endroit, en quelques clics par semaine.</p></div>
+      <div class="ef"><h3>Fiches Google Business</h3><p>Création et optimisation pour être trouvé dans son secteur.</p></div>
+      <div class="ef"><h3>Stratégie et normes graphiques</h3><p>Rapport stratégique et guide de normes pour clarifier une identité de marque.</p></div>
+      <div class="ef" style="border-color:var(--terra)"><h3>Diagnostic d'efficience</h3><p>On regarde vos façons de faire et je vous propose 3 gains rapides.</p></div>
+    </div>
+  </section>
+
+</main>
+
+<div class="cta">
+  <div class="wrap">
+    <h2>Et si votre entreprise était la <em>prochaine</em> ?</h2>
+    <p>Un appel de 15 minutes, gratuit et sans engagement, pour voir ce qui vous apporterait le plus de résultats.</p>
+    <a class="btn" href="https://calendly.com/annie-claude-remillard-hec" target="_blank" rel="noopener">Réserver mon appel →</a>
+    <div class="contact">
+      <a href="mailto:info@pragmatik.ca">info@pragmatik.ca</a>
+      <a href="tel:4383864126">438 386-4126</a>
+      <a href="https://pragmatik.ca">pragmatik.ca</a>
+    </div>
+  </div>
+</div>
+<footer><p>Réfléchir · simplifier · créer · propulser — © 2026 Stratégie Pragmatik · <a href="https://pragmatik.ca">Retour au site</a></p></footer>
+
+</body>
+</html>
