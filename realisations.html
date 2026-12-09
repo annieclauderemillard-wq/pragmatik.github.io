@@ -35,9 +35,32 @@ header{background:var(--foret);color:var(--creme)}
 .intro h1{font-size:clamp(2.4rem,5.4vw,4rem)}
 .intro h1 em{color:var(--sable)}
 .intro p{color:rgba(245,239,227,.86)}
+.mywhy p+p{margin-top:10px}
+.mywhy .sign{font-size:.92rem}
+.mywhy b{color:var(--creme)}
+/* Diagnostics gratuits */
+.free{background:var(--blanc);border:1px solid var(--ligne);border-radius:22px;padding:34px;margin-top:-1px}
+.free-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:22px}
+.free-head h2{font-size:clamp(1.8rem,3.4vw,2.5rem)}
+.free-head p{color:var(--gris);max-width:420px;font-size:.95rem}
+.dx{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.dx div{border-radius:16px;padding:24px;background:var(--creme)}
+.dx .n{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:var(--terra);color:#fff;border-radius:999px;padding:3px 10px}
+.dx h3{font-size:1.35rem;margin:10px 0 6px}
+.dx p{color:var(--gris);font-size:.95rem}
+.dx ul{margin-top:10px;padding-left:18px;color:var(--gris);font-size:.92rem}
+.free .btn{margin-top:22px}
+/* Titres */
+.creds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px}
+.cred{border-left:3px solid var(--sable);padding:4px 0 4px 14px}
+.cred b{font-family:'Fraunces',serif;font-weight:500;font-size:1.3rem;display:block}
+.cred span{display:block;font-weight:700;font-size:.85rem;margin:2px 0 4px}
+.cred p{color:var(--gris);font-size:.9rem}
 .nav{display:flex;gap:8px;flex-wrap:wrap;padding-bottom:22px}
-.nav a{color:var(--creme);text-decoration:none;font-weight:600;font-size:.9rem;padding:8px 15px;border-radius:999px;border:1px solid rgba(245,239,227,.3)}
-.nav a:hover{background:rgba(245,239,227,.12)}
+.nav button{font:inherit;cursor:pointer;background:none;color:var(--creme);font-weight:600;font-size:.9rem;padding:8px 16px;border-radius:999px;border:1px solid rgba(245,239,227,.3);transition:background .2s}
+.nav button:hover{background:rgba(245,239,227,.12)}
+.nav button[aria-pressed="true"]{background:var(--creme);color:var(--foret);border-color:var(--creme)}
+.sec[hidden]{display:none}
 
 /* Sections */
 .sec{padding:64px 0 8px}
@@ -82,6 +105,7 @@ header{background:var(--foret);color:var(--creme)}
 /* Image de marque */
 .brandgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .brandgrid .wide{grid-column:1/-1}
+.brandgrid img:not(.wide){aspect-ratio:16/10;object-fit:cover}
 .brandgrid img{width:100%;border-radius:12px;box-shadow:0 14px 30px -20px rgba(31,42,28,.6)}
 .logo-box{border-radius:12px;display:flex;align-items:center;justify-content:center;min-height:200px;padding:28px}
 .logo-box img{box-shadow:none;max-height:150px;width:auto}
@@ -109,6 +133,13 @@ header{background:var(--foret);color:var(--creme)}
 .ef h3{font-size:1.1rem;margin-bottom:6px}
 .ef p{color:var(--gris);font-size:.92rem}
 
+.shops{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}
+.shop{background:var(--foret);color:var(--creme);border-radius:16px;padding:26px}
+.shop .eyebrow{color:var(--sable)}
+.shop h3{font-size:1.4rem;margin:6px 0 8px}
+.shop p{color:rgba(245,239,227,.85);font-size:.94rem}
+.flow{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.flow span{font-size:.8rem;font-weight:600;border:1px solid rgba(245,239,227,.35);border-radius:999px;padding:4px 11px}
 /* Fin */
 .cta{background:var(--foret-2);color:var(--creme);text-align:center;padding:72px 0;margin-top:72px}
 .cta h2{font-size:clamp(1.9rem,4vw,2.7rem);max-width:700px;margin:0 auto}
@@ -121,7 +152,8 @@ footer a{color:rgba(245,239,227,.85);text-decoration:none}
 
 @media (max-width:900px){
   .intro{grid-template-columns:1fr;gap:14px}
-  .biz,.copy,.eff{grid-template-columns:1fr}
+  .biz,.copy,.eff,.shops,.dx,.creds{grid-template-columns:1fr}
+  .free{padding:24px}
   .reels{grid-template-columns:repeat(2,minmax(0,1fr))}
   .why{grid-template-columns:repeat(2,minmax(0,1fr))}
   .sites{grid-template-columns:1fr}
@@ -153,38 +185,60 @@ footer a{color:rgba(245,239,227,.85);text-decoration:none}
         </svg>
         <span>PRAGMATIK</span>
       </a>
-      <a class="btn" href="https://calendly.com/annie-claude-remillard-hec" target="_blank" rel="noopener">Appel gratuit de 15 min</a>
+      <a class="btn" href="https://info-pragmatik.zohobookings.ca/17936000000032002" target="_blank" rel="noopener">Diagnostic gratuit</a>
     </div>
     <div class="intro">
       <h1>Pragmatique dans l'approche. <em>Ambitieuse dans les résultats.</em></h1>
-      <p>J'écoute, je structure, je livre. Pas de jargon, pas de flafla : des actions concrètes et des outils qui fonctionnent pour les PME de Saint-Jean-sur-Richelieu, de Saint-Hubert et de la Rive-Sud.<br><br><b>Annie-Claude Rémillard</b>, Stratégie Pragmatik</p>
+      <div class="mywhy">
+        <p class="eyebrow" style="color:var(--sable)">Mon pourquoi</p>
+        <p>Les PME d'ici travaillent fort, mais perdent du temps et des clients faute d'une stratégie claire et d'outils adaptés. Ma mission : les aider à obtenir des <b>résultats concrets</b>. Pas de jargon, pas de bla-bla.</p>
+        <p class="sign"><b>Annie-Claude Rémillard</b>, Stratégie Pragmatik</p>
+      </div>
     </div>
-    <nav class="nav" aria-label="Sections">
-      <a href="#affaires">Votre réalité d'affaires</a>
-      <a href="#reseaux">Publications et reels</a>
-      <a href="#redaction">Rédaction</a>
-      <a href="#marque">Image de marque</a>
-      <a href="#sites">Sites web</a>
-      <a href="#efficience">Efficience</a>
-    </nav>
+    <div class="nav" role="group" aria-label="Filtrer les réalisations">
+      <button type="button" data-f="tout" aria-pressed="true">Tout voir</button>
+      <button type="button" data-f="reseaux" aria-pressed="false">Réseaux sociaux</button>
+      <button type="button" data-f="sites" aria-pressed="false">Sites web</button>
+      <button type="button" data-f="efficience" aria-pressed="false">Efficience et boutiques</button>
+    </div>
   </div>
 </header>
 
 <main class="wrap">
+
+  <section class="sec" id="diagnostic">
+    <div class="free">
+      <div class="free-head">
+        <div><p class="eyebrow">Gratuit, sans engagement</p><h2>Commencez par un <em>diagnostic</em></h2></div>
+        <p>Pourquoi gratuit ? Parce qu'aider les PME québécoises fait partie de ma mission. Vous repartez avec un plan clair, que vous travailliez avec moi ou non.</p>
+      </div>
+      <div class="dx">
+        <div><span class="n">Diagnostic 1</span><h3>Votre présence en ligne</h3><p>J'analyse ce que vos clients voient avant de vous appeler.</p><ul><li>Votre site web : clair, rapide, adapté au cellulaire ?</li><li>Votre fiche Google : trouvée, complète, bien notée ?</li><li>Vos réseaux sociaux : actifs, cohérents, efficaces ?</li></ul></div>
+        <div><span class="n">Diagnostic 2</span><h3>La performance de vos processus</h3><p>On regarde ensemble où vous perdez du temps chaque semaine.</p><ul><li>Soumissions et suivi des clients</li><li>Facturation et paperasse</li><li>Outils en place et ce qui pourrait s'automatiser</li></ul></div>
+      </div>
+      <p style="margin-top:16px;font-weight:600">Dans les deux cas, vous recevez un <b>rapport de recommandations</b> simple et priorisé.</p>
+      <a class="btn" href="https://info-pragmatik.zohobookings.ca/17936000000032002" target="_blank" rel="noopener">Réserver mon diagnostic gratuit</a>
+    </div>
+  </section>
 
   <section class="sec" id="affaires">
     <div class="head"><h2>Je comprends votre <em>réalité d'affaires</em></h2><span>Avant de créer, je comprends comment vous vendez</span></div>
     <div class="biz">
       <div class="bz"><h3>Je parle le langage des entrepreneurs</h3><p>Soumissions, licence RBQ, garantie GCR, membre de la CMEQ, saisons creuses et pleines : je sais ce qui rassure vos clients et je le mets de l'avant, sans jargon.</p></div>
       <div class="bz"><h3>Chaque publication a un objectif</h3><p>Faire appeler, faire demander une soumission, préparer la prochaine saison, faire connaître le propriétaire. Le contenu suit votre cycle de vente, pas l'inverse.</p></div>
-      <div class="bz"><h3>Une formation en stratégie</h3><p>CRHA, je termine un DESS en analyse d'affaires TI à HEC Montréal, avec une expérience en stratégie et en développement organisationnel dans une grande organisation.</p></div>
+      <div class="bz"><h3>Les gens, la gestion et la techno</h3><p>Mes trois formations me donnent une vue d'ensemble, avec une expérience en stratégie dans une grande organisation.</p></div>
     </div>
     <div class="sectors">
       <span>Construction et maisons neuves</span><span>Électricité</span><span>Entretien extérieur</span><span>Déneigement</span><span>Planchers</span><span>Patios et clôtures</span><span>Services financiers</span><span>Coiffure</span><span>Musique</span>
     </div>
+    <div class="creds">
+      <div class="cred"><b>CRHA</b><span>Conseillère en ressources humaines agréée</span><p>Membre de l'Ordre des CRHA du Québec. Je comprends les gens et l'organisation du travail.</p></div>
+      <div class="cred"><b>B.A.A.</b><span>Baccalauréat en administration des affaires</span><p>Gestion, finances, marketing : je parle la langue des chiffres et des ventes.</p></div>
+      <div class="cred"><b>D.E.S.S.</b><span>Diplôme d'études supérieures spécialisées en analyse d'affaires TI</span><p>HEC Montréal, en cours. Analyser les processus et choisir les bons outils technos.</p></div>
+    </div>
   </section>
 
-  <section class="sec" id="reseaux">
+  <section class="sec" id="reseaux" data-cat="reseaux">
     <div class="head"><h2>Publications et <em>reels</em></h2><span>Facebook · Instagram · TikTok</span></div>
     <h3 class="sub">Publications <small>Format carré</small></h3>
     <div class="posts">
@@ -204,7 +258,7 @@ footer a{color:rgba(245,239,227,.85);text-decoration:none}
     </div>
   </section>
 
-  <section class="sec" id="redaction">
+  <section class="sec" id="redaction" data-cat="reseaux">
     <div class="head"><h2>La <em>rédaction</em></h2><span>Des textes publiés, tels quels</span></div>
     <div class="copy">
       <article class="cp">
@@ -261,27 +315,25 @@ Réservez avant le grand froid. Soumission gratuite en 24 heures !
     </div>
   </section>
 
-  <section class="sec" id="marque">
-    <div class="head"><h2>Image de marque <em>&amp;</em> bannières</h2><span>Logos, bannières de page, visuels</span></div>
+  <section class="sec" id="marque" data-cat="reseaux">
+    <div class="head"><h2>Image de marque <em>&amp;</em> bannières</h2><span>Bannières de page et visuels</span></div>
     <div class="brandgrid">
       <img class="wide" src="pf-ban-dec.jpg" alt="Bannière DEC Électrique : Précision. Fiabilité." loading="lazy">
       <img src="pf-ban-g2.jpg" alt="Bannière G2 Stratèges : Un bon parcours, ça se planifie" loading="lazy">
       <img src="pf-ban-jarry.jpg" alt="Bannière Jarry Construction générale" loading="lazy">
-      <div class="logo-box" style="background:var(--foret)"><img src="pf-logo-fdt.png" alt="Logo FDT Construction" style="mix-blend-mode:screen" loading="lazy"></div>
-      <div class="logo-box" style="background:#fff;border:1px solid var(--ligne)"><img src="pf-logo-auto.png" alt="Logo Auto Option" loading="lazy"></div>
     </div>
   </section>
 
-  <section class="sec" id="sites">
+  <section class="sec" id="sites" data-cat="sites">
     <div class="head"><h2>Sites <em>web</em></h2><span>Ordinateur · mobile · cliquez pour visiter</span></div>
     <div class="sites">
-      <article class="site"><a class="shot" href="https://fdtconstruction.com" target="_blank" rel="noopener"><div class="frame"><div class="bar"><i></i><i></i><i></i><u>fdtconstruction.com</u></div><img src="pf-site-fdt.jpg" alt="Site de FDT Construction sur ordinateur" loading="lazy"></div><div class="phone"><img src="pf-mob-fdt.jpg" alt="Site de FDT Construction sur mobile" loading="lazy"></div></a>
+      <article class="site"><a class="shot" href="https://fdtconstruction.com" target="_blank" rel="noopener"><div class="frame"><div class="bar"><i></i><i></i><i></i><u>fdtconstruction.com</u></div><img src="cs-fdt-desk.jpg" alt="Site de FDT Construction sur ordinateur" loading="lazy"></div><div class="phone"><img src="cs-fdt-mob.jpg" alt="Site de FDT Construction sur mobile" loading="lazy"></div></a>
         <div class="meta"><span class="tag">Entrepreneur général · Saint-Jean-sur-Richelieu</span><h3>FDT Construction</h3><p>Nouvelle image de marque et site centré sur la charpente de bois et les modèles personnalisables.</p><a class="link" href="https://fdtconstruction.com" target="_blank" rel="noopener">fdtconstruction.com →</a></div></article>
 
       <article class="site"><a class="shot" href="https://lavageunion.com" target="_blank" rel="noopener"><div class="frame"><div class="bar"><i></i><i></i><i></i><u>lavageunion.com</u></div><img src="pf-site-lavage.jpg" alt="Site de Lavage Union sur ordinateur" loading="lazy"></div><div class="phone"><img src="pf-mob-lavage.jpg" alt="Site de Lavage Union sur mobile" loading="lazy"></div></a>
         <div class="meta"><span class="tag">Entretien extérieur · Montréal et Rive-Sud</span><h3>Lavage Union</h3><p>Passage de Wix à un site sur mesure, avec demande de soumission en ligne intégrée.</p><a class="link" href="https://lavageunion.com" target="_blank" rel="noopener">lavageunion.com →</a></div></article>
 
-      <article class="site"><a class="shot" href="https://decelectrique.com" target="_blank" rel="noopener"><div class="frame"><div class="bar"><i></i><i></i><i></i><u>decelectrique.com</u></div><img src="pf-site-dec.jpg" alt="Site de DEC Électrique sur ordinateur" loading="lazy"></div><div class="phone"><img src="pf-mob-dec.jpg" alt="Site de DEC Électrique sur mobile" loading="lazy"></div></a>
+      <article class="site"><a class="shot" href="https://decelectrique.com" target="_blank" rel="noopener"><div class="frame"><div class="bar"><i></i><i></i><i></i><u>decelectrique.com</u></div><img src="cs-dec-desk.jpg" alt="Site de DEC Électrique sur ordinateur" loading="lazy"></div><div class="phone"><img src="cs-dec-mob.jpg" alt="Site de DEC Électrique sur mobile" loading="lazy"></div></a>
         <div class="meta"><span class="tag">Électricien · Saint-Jean-sur-Richelieu</span><h3>DEC Électrique</h3><p>Site animé à effet « wow » sur mobile, fiche Google, réseaux sociaux et publicités.</p><a class="link" href="https://decelectrique.com" target="_blank" rel="noopener">decelectrique.com →</a></div></article>
 
       <article class="site"><a class="shot" href="https://fluidecoiffure.com" target="_blank" rel="noopener"><div class="frame"><div class="bar"><i></i><i></i><i></i><u>fluidecoiffure.com</u></div><img src="pf-site-fluide.jpg" alt="Site de Fluide Coiffure sur ordinateur" loading="lazy"></div><div class="phone"><img src="pf-mob-fluide.jpg" alt="Site de Fluide Coiffure sur mobile" loading="lazy"></div></a>
@@ -301,15 +353,19 @@ Réservez avant le grand froid. Soumission gratuite en 24 heures !
     </div>
   </section>
 
-  <section class="sec" id="efficience">
-    <div class="head"><h2>Efficience <em>&amp;</em> outils</h2><span>Moins de paperasse, plus de temps pour vos clients</span></div>
+  <section class="sec" id="efficience" data-cat="efficience">
+    <div class="head"><h2>Efficience <em>&amp;</em> boutiques en ligne</h2><span>Moins de manuel, plus de temps pour vos clients</span></div>
+    <div class="shops">
+      <div class="shop"><p class="eyebrow">Plancher Nouveau Monde · en cours</p><h3>Boutique en ligne bilingue</h3><p>Boutique Shopify français-anglais, cueillette en magasin ou livraison, et une caisse qui servira aussi au futur magasin.</p><div class="flow"><span>Commande</span><span>Paiement</span><span>Confirmation</span><span>Suivi automatisé</span></div></div>
+      <div class="shop"><p class="eyebrow">KabanConcept</p><h3>Site transactionnel</h3><p>Vente en ligne avec toute l'infrastructure derrière : les commandes et les suivis roulent tout seuls, sans ressaisie.</p><div class="flow"><span>Commande</span><span>Paiement</span><span>Courriels de suivi</span><span>Livraison</span></div></div>
+    </div>
     <div class="eff">
       <div class="ef"><h3>Soumissions qui se calculent seules</h3><p>Gabarit pour un entrepreneur général : prix, taxes et exclusions se remplissent automatiquement.</p></div>
       <div class="ef"><h3>Soumissions et factures pro</h3><p>Gabarits à l'image de l'entreprise avec TPS et TVQ calculées, pour une entreprise de fondations.</p></div>
       <div class="ef"><h3>CRM et facturation automatisée</h3><p>Prospects, factures récurrentes et relances au même endroit, en quelques clics par semaine.</p></div>
       <div class="ef"><h3>Fiches Google Business</h3><p>Création et optimisation pour être trouvé dans son secteur.</p></div>
       <div class="ef"><h3>Stratégie et normes graphiques</h3><p>Rapport stratégique et guide de normes pour clarifier une identité de marque.</p></div>
-      <div class="ef" style="border-color:var(--terra)"><h3>Diagnostic d'efficience</h3><p>On regarde vos façons de faire et je vous propose 3 gains rapides.</p></div>
+      <div class="ef" style="border-color:var(--terra)"><h3>Diagnostic de performance, gratuit</h3><p>De votre présence en ligne ou de vos façons de faire, avec un rapport de recommandations.</p></div>
     </div>
   </section>
 
@@ -318,8 +374,8 @@ Réservez avant le grand froid. Soumission gratuite en 24 heures !
 <div class="cta">
   <div class="wrap">
     <h2>Et si votre entreprise était la <em>prochaine</em> ?</h2>
-    <p>Un appel de 15 minutes, gratuit et sans engagement, pour voir ce qui vous apporterait le plus de résultats.</p>
-    <a class="btn" href="https://calendly.com/annie-claude-remillard-hec" target="_blank" rel="noopener">Réserver mon appel →</a>
+    <p>Je vous offre un diagnostic de performance gratuit, de votre présence en ligne ou de vos processus, avec un rapport de recommandations. Sans engagement.</p>
+    <a class="btn" href="https://info-pragmatik.zohobookings.ca/17936000000032002" target="_blank" rel="noopener">Réserver mon diagnostic →</a>
     <div class="contact">
       <a href="mailto:info@pragmatik.ca">info@pragmatik.ca</a>
       <a href="tel:4383864126">438 386-4126</a>
@@ -329,5 +385,16 @@ Réservez avant le grand froid. Soumission gratuite en 24 heures !
 </div>
 <footer><p>Réfléchir · simplifier · créer · propulser — © 2026 Stratégie Pragmatik · <a href="https://pragmatik.ca">Retour au site</a></p></footer>
 
+<script>
+(function(){
+  var btns=document.querySelectorAll('.nav button'), secs=document.querySelectorAll('.sec[data-cat]');
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f');
+    btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    secs.forEach(function(s){s.hidden=!(f==='tout'||s.getAttribute('data-cat')===f)});
+    if(f!=='tout'){var first=document.querySelector('.sec[data-cat="'+f+'"]'); if(first) first.scrollIntoView({behavior:'smooth',block:'start'});}
+  })});
+})();
+</script>
 </body>
 </html>
